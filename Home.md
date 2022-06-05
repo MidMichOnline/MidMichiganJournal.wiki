@@ -17,6 +17,9 @@ https://groups.google.com/g/mmj-editors
 ## Facebook
 TBD
 
+## Twitter
+https://twitter.com/midmichjournal
+
 ## Reddit
 https://www.reddit.com/r/MidMichiganJournal/
 
