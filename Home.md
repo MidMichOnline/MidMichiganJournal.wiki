@@ -19,3 +19,6 @@ TBD
 
 ## Reddit
 https://www.reddit.com/r/MidMichiganJournal/
+
+## Google Drive
+https://drive.google.com/drive/folders/1zNywHIHxpel5KMrKOhbo1idqZyAXFGEx?usp=sharing
